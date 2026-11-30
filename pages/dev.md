@@ -8,6 +8,7 @@ permalink: /dev/
 
 ### apps
 - [lines](https://olekslitus.com/lines/) - calm, beautiful notes that stay yours
+- [lenstica](https://lenstica.com) - security monitoring for your dev machine, built from pluggable lenses
 
 ### teaching
 - Helped design and TAed DS3500 with Prof. Rachlin
